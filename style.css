@@ -94,28 +94,6 @@ section{
     font-size: 4.5rem;
 }
 
-
-/* @media(max-width:995px){
-    nav{
-        position: absolute;
-        display: none;
-        top: 0;
-        right: 0;
-        width: 40%;
-        border-bottom: 3px solid #b74b4b;
-        border-bottom-left-radius: 2rem;
-        padding: 1rem solid;
-        background-color: #161616;
-        border-top: rgba(0,0,0,0.1);
-    }
-    nav.active {
-        display: block;
-    }
-    nav a{
-        display: block;
-        font-size: 2rem;
-        margin: 3rem 0;
-    }
     nav a:hover,
     nav a.active{
 padding: 1rem;
@@ -154,14 +132,6 @@ color: #ff4d6d;
     font-size: 2.8rem;
     margin:1.5rem 0;
     }
-/* span{
-    color: #b74b4b;
-} */
-/* .home-content h3{
-    font-size: 4rem;
-    margin-bottom: 1rem;
-    font-weight: 700; */
-/* } */
 
 .typing-text{
    color: #ff4d6d;
@@ -442,50 +412,6 @@ footer {
     font-size: 1.4rem;
     border-top: 1px solid #292929;
 }
-
-/* .typing-text span{
-    position: relative;
-}
-.typing-text span::before{
-    content:"software Developer";
-    color: #b74b4b;
-    animation: words 20s infinite;
-}
-.typing-text span::after{
-    content: "";
-    background-color: #161616;
-    position: absolute;
-    width:calc(100% +8px);
-    height: 100%;
-    border-left:3px solid black;
-    right: -8;
-    animation:cursor 0.6 infinite;
-} */
-/* @keyframes cursor{
-    to{
-        border-left: 3px solid #b74b4b;
-    }
-}
-
-@keyframes words{
-    0%,20%{
-        content:"Web Developer"
-    }
-    21%,40%{
-        content: "Developer";
-    }
-    41%,60%{
-        content: "Web Designer";
-    }
-    61%,80%{
-        content: "Youtuber";
-    }
-    81%,100%{
-        content: "Script Writer"
-    }
-} */
-
-
 @media(max-width:995px){
     .header{
         padding:2rem 5%;
