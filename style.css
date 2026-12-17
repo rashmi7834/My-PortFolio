@@ -1,4 +1,4 @@
-/* Option 2: Import via CSS */
+
 @import url("https://cdn.jsdelivr.net/npm/bootstrap-icons@1.3.0/font/bootstrap-icons.css");
 
 *{
@@ -434,9 +434,6 @@ section{
 font-size: 4rem;
 }
 }
-
-
-
 
 @media(max-width:768px){
     
